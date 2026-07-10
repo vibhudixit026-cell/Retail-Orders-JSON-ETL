@@ -1,0 +1,6 @@
+product_id,product_name,category,price,quantity
+P03,Laptop Stand,Electronics,75.0,1
+P04,Gaming Headset,Electronics,60.0,2
+P02,Bluetooth Keyboard,Electronics,45.0,2
+P01,Wireless Mouse,Electronics,25.0,2
+P05,Desk Organizer,Furniture,30.0,1

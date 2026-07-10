@@ -1,0 +1,10 @@
+customer_id,customer_name,email,address
+102,Jane Smith,janesmith@example.com,456 Oak StSpringfield
+104,Bob Brown,bobbrown@example.com,101 Maple StSpringfield
+105,Sania,sania@example.com,102 Pine StSpringfield
+106,Rohit,rohit@example.com,103 Cedar StSpringfield
+107,Nina Patel,ninapatel@example.com,104 Birch StSpringfield
+108,Tom Harris,tomharris@example.com,105 Oak StSpringfield
+109,Eva Lee,evalee@example.com,106 Elm StSpringfield
+101,John Doe,johndoe@example.com,123 Main StSpringfield
+103,Alice Johnson,alicejohnson@example.com,789 Birch StSpringfield
